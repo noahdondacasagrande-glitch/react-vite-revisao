@@ -4,6 +4,8 @@ import { RouterProvider } from "react-router/dom";
 import './index.css'
 import App from './App.jsx'
 import Charts from './Charts.jsx';
+import Contact from './Contact.jsx';
+import Product from './Products.jsx'
 
 const router = createBrowserRouter([
   {
@@ -13,6 +15,15 @@ const router = createBrowserRouter([
   {
     path: "/charts",
     element:<Charts/>,
+  },
+
+  {
+    path: "/product",
+    element:<Product/>,
+  },
+    {
+    path: "/contact",
+    element:<Contact/>,
   },
 ]);
 
